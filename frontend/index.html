@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#d70018">
+    <meta name="description" content="Khám phá sản phẩm, lọc theo danh mục và giá, kiểm tra tồn kho và theo dõi đơn hàng tại SOA Store.">
+    <title>SOA Store · Mua sắm dễ dàng</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/catalog.css">
+    <link rel="stylesheet" href="/assets/css/storefront.css?v=redesign-4">
+    <script src="/assets/js/api.js?v=shopping-address-2" defer></script>
+    <script src="/assets/js/account.js?v=shopping-address-2" defer></script>
+    <script src="/assets/js/catalog.js?v=prototype-1" type="module"></script>
+  </head>
+  <body>
+    <div class="store-promo">
+      <span>Miễn phí giao hàng cho đơn từ 500.000₫</span>
+      <span>Đổi trả trong 15 ngày</span>
+      <span>Hỗ trợ 24/7</span>
+    </div>
+    <header class="store-header">
+      <a class="brand" href="/" aria-label="SOA Store, về trang chủ">
+        <span class="brand-symbol" aria-hidden="true">S</span>
+        SOA<span class="brand-store">store</span>
+      </a>
+      <form class="store-search" action="/" method="get" role="search">
+        <label class="visually-hidden" for="store-search-input">Tìm kiếm sản phẩm</label>
+        <input id="store-search-input" name="keyword" type="search" placeholder="Bạn cần tìm gì hôm nay?" autocomplete="off">
+        <button type="submit" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        </button>
+      </form>
+      <nav class="store-nav" aria-label="Điều hướng chính">
+        <a href="#catalog">Sản phẩm</a>
+        <a href="#categories">Danh mục</a>
+        <a class="store-cart-link" href="/cart.html">Giỏ hàng</a>
+        <span class="store-account-nav" data-account-nav>
+          <a data-guest href="/login.html">Đăng nhập</a>
+          <a data-guest href="/register.html">Đăng ký</a>
+          <a data-signed-in href="/profile.html" hidden>Hồ sơ của tôi</a>
+        </span>
+      </nav>
+    </header>
+    <nav class="mega-nav" aria-label="Danh mục nổi bật">
+      <a href="#catalog" data-category-shortcut="Điện thoại"><span>▣</span> Điện thoại</a>
+      <a href="#catalog" data-category-shortcut="Laptop"><span>▰</span> Laptop</a>
+      <a href="#catalog" data-category-shortcut="Tablet"><span>▧</span> Tablet</a>
+      <a href="#catalog" data-category-shortcut="Apple"><span>●</span> Apple</a>
+      <a href="#catalog" data-category-shortcut="Âm thanh"><span>◉</span> Tai nghe - Loa</a>
+      <a href="#catalog" data-category-shortcut="Đồng hồ"><span>◷</span> Đồng hồ</a>
+      <a href="#catalog" data-category-shortcut="Phụ kiện"><span>⌁</span> Phụ kiện</a>
+      <a href="#catalog" data-category-shortcut="Gaming"><span>✚</span> Gaming</a>
+      <a href="#catalog" data-category-shortcut="Nhà thông minh"><span>⌂</span> Nhà thông minh</a>
+    </nav>
+    <main class="store-main">
+      <section class="hero catalog-hero home-hero" aria-labelledby="home-title">
+        <div class="catalog-hero-copy home-hero-copy">
+          <p class="eyebrow">SOA STORE · MUA SẮM DỄ DÀNG</p>
+          <h1 id="home-title">Tìm món <span>bạn cần.</span></h1>
+          <p>Khám phá sản phẩm theo danh mục, so sánh giá và kiểm tra tình trạng hàng trước khi đặt mua.</p>
+          <div class="home-hero-actions">
+            <a class="button" href="#catalog">Khám phá sản phẩm <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#categories">Xem danh mục</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="/assets/images/account-shopping-bag-blue.webp" alt="">
+        </div>
+      </section>
+
+      <section class="store-benefits" aria-label="Trải nghiệm mua sắm">
+        <article class="store-benefit"><span class="store-benefit-icon" aria-hidden="true">⌕</span><span><strong>Tìm nhanh, lọc dễ</strong><span>Thu hẹp lựa chọn theo danh mục và mức giá.</span></span></article>
+        <article class="store-benefit"><span class="store-benefit-icon" aria-hidden="true">₫</span><span><strong>Giá và tồn kho rõ ràng</strong><span>Xem thông tin trước khi thêm vào giỏ.</span></span></article>
+        <article class="store-benefit"><span class="store-benefit-icon" aria-hidden="true">✓</span><span><strong>Đơn hàng trong tầm tay</strong><span>Thanh toán và xem lịch sử mua hàng dễ dàng.</span></span></article>
+      </section>
+
+      <section class="flash-section" aria-labelledby="flash-title">
+        <div class="flash-heading">
+          <div>
+            <p class="flash-label">GIỜ VÀNG GIÁ SỐC</p>
+            <h2 id="flash-title">Flash Sale</h2>
+          </div>
+          <div class="flash-countdown" aria-label="Thời gian khuyến mãi còn lại">
+            <span>Kết thúc sau</span>
+            <strong data-countdown-hours>08</strong><b>:</b>
+            <strong data-countdown-minutes>30</strong><b>:</b>
+            <strong data-countdown-seconds>00</strong>
+          </div>
+          <a class="flash-view-all" href="#catalog">Xem tất cả →</a>
+        </div>
+        <div id="flash-products" class="flash-products" aria-live="polite"></div>
+      </section>
+
+      <section class="brand-section" aria-labelledby="brand-title">
+        <div class="section-heading">
+          <div><h2 id="brand-title">Thương hiệu nổi bật</h2><p>Chọn nhanh dòng sản phẩm yêu thích.</p></div>
+        </div>
+        <div class="brand-grid">
+          <button type="button" data-brand-filter="Nova">NOVA</button>
+          <button type="button" data-brand-filter="Pixel">PIXEL</button>
+          <button type="button" data-brand-filter="Laptop">LAPTOP</button>
+          <button type="button" data-brand-filter="Wave">WAVE</button>
+          <button type="button" data-brand-filter="Fit">FIT</button>
+        </div>
+      </section>
+
+      <section class="product-showcase" aria-labelledby="phone-title">
+        <div class="section-heading"><div><h2 id="phone-title">Điện thoại nổi bật</h2><p>Sản phẩm được quan tâm trong danh mục điện thoại.</p></div><a class="purchase-link" href="#catalog" data-show-category="Điện thoại">Xem tất cả →</a></div>
+        <div class="showcase-grid" data-home-showcase="phone"></div>
+      </section>
+
+      <section class="product-showcase" aria-labelledby="laptop-title">
+        <div class="section-heading"><div><h2 id="laptop-title">Laptop nổi bật</h2><p>Cấu hình học tập, văn phòng và sáng tạo.</p></div><a class="purchase-link" href="#catalog" data-show-category="Laptop">Xem tất cả →</a></div>
+        <div class="showcase-grid" data-home-showcase="laptop"></div>
+      </section>
+
+      <section class="product-showcase" aria-labelledby="bestseller-title">
+        <div class="section-heading"><div><h2 id="bestseller-title">Sản phẩm bán chạy</h2><p>Những lựa chọn được khách hàng ưu tiên.</p></div><a class="purchase-link" href="#catalog">Xem tất cả →</a></div>
+        <div class="showcase-grid" data-home-showcase="bestseller"></div>
+      </section>
+
+      <section class="news-section" aria-labelledby="news-title">
+        <div class="section-heading"><div><h2 id="news-title">Tin tức công nghệ</h2><p>Cập nhật xu hướng và tư vấn mua sắm.</p></div></div>
+        <div class="news-grid">
+          <article><span class="news-topic">TIN TỨC</span><h3>Những công nghệ đáng chú ý trong thiết bị di động</h3><p>Tổng quan chip AI, camera và pin giúp bạn chọn thiết bị phù hợp.</p></article>
+          <article><span class="news-topic">TƯ VẤN</span><h3>Cách chọn laptop theo nhu cầu thực tế</h3><p>So sánh hiệu năng, thời lượng pin và màn hình cho từng mục đích sử dụng.</p></article>
+          <article><span class="news-topic">HƯỚNG DẪN</span><h3>Mẹo sử dụng thiết bị công nghệ an toàn</h3><p>Bảo vệ dữ liệu, pin và phụ kiện với những thao tác đơn giản.</p></article>
+        </div>
+      </section>
+
+      <section id="categories" class="category-showcase" aria-labelledby="categories-title">
+        <div class="section-heading">
+          <div><h2 id="categories-title">Mua sắm theo danh mục</h2><p>Chọn nhóm sản phẩm bạn quan tâm để bắt đầu.</p></div>
+          <a class="purchase-link" href="#catalog">Xem tất cả sản phẩm <span aria-hidden="true">→</span></a>
+        </div>
+        <div id="featured-categories" class="category-showcase-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="catalog" aria-labelledby="catalog-title">
+        <div id="catalog-heading" class="catalog-heading">
+          <div><h2 id="catalog-title">Khám phá sản phẩm</h2><p class="catalog-intro">Lọc danh sách để nhanh chóng tìm được lựa chọn phù hợp.</p></div>
+          <div class="catalog-heading-actions"><p id="catalog-count" role="status"></p><label for="catalog-sort">Sắp xếp</label><select id="catalog-sort"><option value="featured">Nổi bật</option><option value="price-asc">Giá tăng dần</option><option value="price-desc">Giá giảm dần</option><option value="name">Tên A-Z</option></select></div>
+        </div>
+        <form id="catalog-filters" class="catalog-filters" role="search" aria-label="Tìm và lọc sản phẩm" novalidate>
+          <div class="catalog-search">
+            <label for="catalog-keyword">Tìm sản phẩm</label>
+            <div class="catalog-search-row">
+              <input id="catalog-keyword" name="keyword" type="search" maxlength="200" placeholder="Nhập tên sản phẩm hoặc mã SKU" autocomplete="off">
+              <button type="submit" class="catalog-action">Tìm kiếm</button>
+            </div>
+          </div>
+          <div class="catalog-filter-row">
+            <div class="catalog-category">
+              <label for="catalog-category">Danh mục</label>
+              <select id="catalog-category" name="category_id" disabled><option value="">Tất cả danh mục</option></select>
+              <p id="category-message" class="catalog-note" role="status" hidden></p>
+            </div>
+              <div class="catalog-brand">
+                <label for="catalog-brand">Thương hiệu</label>
+                <select id="catalog-brand" name="brand"><option value="">Tất cả thương hiệu</option></select>
+              </div>
+              <div class="catalog-spec">
+                <label for="catalog-spec">Cấu hình</label>
+                <select id="catalog-spec" name="spec"><option value="">Tất cả cấu hình</option><option value="RAM">Nhiều RAM</option><option value="Chip">Chip cao cấp</option><option value="Pin">Pin lớn</option></select>
+              </div>
+            <fieldset class="catalog-price-filter">
+              <legend>Khoảng giá</legend>
+              <div class="catalog-price-values" aria-hidden="true"><span id="catalog-min-value">0 ₫</span><span id="catalog-max-value">100.000.000 ₫</span></div>
+              <div id="catalog-price-range" class="catalog-price-range">
+                <div class="catalog-price-track" aria-hidden="true"></div>
+                <input id="catalog-min-price" type="range" min="0" max="1000" step="1" value="0" aria-label="Giá thấp nhất" aria-valuetext="0 ₫">
+                <input id="catalog-max-price" type="range" min="0" max="1000" step="1" value="1000" aria-label="Giá cao nhất" aria-valuetext="100.000.000 ₫">
+              </div>
+              <div class="catalog-price-ticks" aria-hidden="true"><span>0 ₫</span><span>1 tr</span><span>10 tr</span><span>100 tr</span></div>
+            </fieldset>
+            <div class="catalog-filter-actions"><button id="catalog-clear" type="button" class="catalog-text-action">Xóa bộ lọc</button></div>
+          </div>
+        </form>
+        <div id="catalog-status" class="catalog-state" role="status">Đang tải sản phẩm…</div>
+        <button id="catalog-retry" type="button" class="catalog-action catalog-action-secondary" hidden>Thử lại</button>
+        <div id="product-grid" class="catalog-grid" aria-label="Danh sách sản phẩm"></div>
+        <nav id="catalog-pagination" class="catalog-pagination" aria-label="Phân trang sản phẩm" hidden>
+          <button id="catalog-prev" type="button" class="catalog-action catalog-action-secondary">Trang trước</button>
+          <span id="catalog-page"></span>
+          <button id="catalog-next" type="button" class="catalog-action catalog-action-secondary">Trang sau</button>
+        </nav>
+        <template id="product-card-template">
+          <article class="product-card">
+            <a class="product-card-link">
+              <div class="product-media" data-product-media><span class="product-placeholder">Chưa có ảnh</span><img alt="" decoding="async" loading="lazy" hidden></div>
+              <div class="product-card-body">
+                <p class="product-category" data-category hidden></p>
+                <h3 data-name></h3>
+                <p class="product-price" data-price></p>
+                <p class="product-stock" data-stock>Đang kiểm tra tồn kho…</p>
+              </div>
+            </a>
+          </article>
+        </template>
+      </section>
+    </main>
+    <section class="support-strip" aria-label="Hỗ trợ khách hàng">
+      <a href="/orders.html"><strong>Tra cứu đơn hàng</strong><span>Theo dõi tình trạng mua hàng</span></a>
+      <a href="/profile.html"><strong>Hồ sơ của tôi</strong><span>Quản lý thông tin và địa chỉ</span></a>
+      <a href="/cart.html"><strong>Giỏ hàng</strong><span>Xem sản phẩm đã chọn</span></a>
+      <a href="/login.html"><strong>Đăng nhập</strong><span>Nhận ưu đãi dành riêng</span></a>
+    </section>
+    <footer>
+      <div class="store-footer">
+        <div class="store-footer-brand"><a class="brand" href="/"><span class="brand-symbol" aria-hidden="true">S</span>SOA Store</a><p>Hệ thống bán lẻ thiết bị công nghệ, phụ kiện và giải pháp nhà thông minh.</p><p><strong>Liên hệ:</strong> 1900 6868 · hello@soastore.vn</p></div>
+        <div class="store-footer-links"><h2>Mua sắm</h2><a href="#catalog">Tất cả sản phẩm</a><a href="#categories">Danh mục</a><a href="/cart.html">Giỏ hàng</a><a href="/orders.html">Tra cứu đơn hàng</a></div>
+        <div class="store-footer-links"><h2>Chính sách</h2><a href="#">Chính sách bảo hành</a><a href="#">Chính sách đổi trả</a><a href="#">Chính sách giao hàng</a><a href="#">Hỗ trợ thanh toán</a></div>
+      </div>
+      <div class="store-footer-bottom">© SOA Store · Cửa hàng trực tuyến</div>
+    </footer>
+  </body>
+</html>

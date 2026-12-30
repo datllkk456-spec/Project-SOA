@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hồ sơ của tôi · SOA Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/css/account.css?v=admin-1">
+    <link rel="stylesheet" href="/assets/css/storefront.css?v=redesign-4">
+    <script src="/assets/js/prototype-account.js" defer></script>
+  </head>
+  <body class="account-page">
+    <header class="account-header">
+      <div class="container account-bar">
+        <a class="account-brand" href="/">SOA Store</a>
+        <button type="button" id="account-logout" class="btn btn-outline-secondary account-logout">Đăng xuất</button>
+      </div>
+    </header>
+
+    <main class="container account-main">
+      <section class="account-card account-card-wide" aria-labelledby="account-title">
+        <h1 id="account-title">Hồ sơ của tôi</h1>
+        <p class="account-intro">Cập nhật số điện thoại và địa chỉ liên hệ.</p>
+        <div id="account-message" role="status" aria-live="polite"></div>
+        <button type="button" id="profile-retry" class="btn btn-outline-primary mb-3" hidden>Thử tải lại hồ sơ</button>
+        <form data-account-form="profile" method="post" novalidate>
+          <fieldset disabled>
+            <div class="row gx-3">
+              <div class="col-sm-6 account-field">
+                <label class="form-label" for="full-name">Họ và tên</label>
+                <input class="form-control" id="full-name" name="full_name" readonly>
+              </div>
+              <div class="col-sm-6 account-field">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" id="email" name="email" readonly>
+              </div>
+            </div>
+            <div class="account-field">
+              <label class="form-label" for="phone">Số điện thoại</label>
+              <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel-national" aria-describedby="phone-error phone-hint">
+              <div class="account-error" id="phone-error" aria-live="polite"></div>
+              <div class="form-text" id="phone-hint">Nếu nhập, dùng 10 chữ số bắt đầu bằng 0.</div>
+            </div>
+            <fieldset class="profile-address">
+              <legend>Địa chỉ liên hệ</legend>
+              <div id="legacy-profile-address" class="legacy-profile-address" hidden>
+                <strong>Địa chỉ đã lưu</strong>
+                <p id="legacy-profile-address-text"></p>
+                <p class="form-text">Điền các ô bên dưới để thay bằng địa chỉ chi tiết.</p>
+              </div>
+              <div class="account-field">
+                <label class="form-label" for="address-street">Số nhà, tên đường hoặc thôn/ấp</label>
+                <input class="form-control" id="address-street" data-address-part="street" autocomplete="shipping address-line1" maxlength="250" aria-describedby="address-street-error">
+                <div class="account-error" id="address-street-error" aria-live="polite"></div>
+              </div>
+              <div class="account-field">
+                <label class="form-label" for="address-extra">Tòa nhà, tầng, căn hộ <span class="profile-address-optional">(nếu có)</span></label>
+                <input class="form-control" id="address-extra" data-address-part="extra" autocomplete="shipping address-line2" maxlength="180" aria-describedby="address-extra-error">
+                <div class="account-error" id="address-extra-error" aria-live="polite"></div>
+              </div>
+              <div class="row gx-3">
+                <div class="col-sm-6 account-field">
+                  <label class="form-label" for="address-ward">Phường/xã</label>
+                  <input class="form-control" id="address-ward" data-address-part="ward" autocomplete="shipping address-level2" maxlength="100" aria-describedby="address-ward-error">
+                  <div class="account-error" id="address-ward-error" aria-live="polite"></div>
+                </div>
+                <div class="col-sm-6 account-field">
+                  <label class="form-label" for="address-province">Tỉnh/thành phố</label>
+                  <input class="form-control" id="address-province" data-address-part="province" autocomplete="shipping address-level1" maxlength="100" aria-describedby="address-province-error">
+                  <div class="account-error" id="address-province-error" aria-live="polite"></div>
+                </div>
+              </div>
+              <button type="button" id="clear-profile-address" class="btn btn-link profile-address-clear" hidden>Xóa địa chỉ</button>
+              <p id="profile-address-removal" class="form-text" role="status" hidden>Địa chỉ sẽ được xóa khi bạn bấm Lưu thay đổi.</p>
+            </fieldset>
+            <button type="submit" class="btn btn-primary account-submit">Lưu thay đổi</button>
+          </fieldset>
+        </form>
+        <nav class="profile-tabs" aria-label="Tài khoản">
+          <a href="/orders.html">Lịch sử mua hàng</a>
+          <a href="/orders.html">Theo dõi đơn hàng</a>
+          <button type="button" id="favorite-toggle">Danh sách yêu thích</button>
+          <button type="button" id="address-toggle">Quản lý địa chỉ</button>
+        </nav>
+        <nav class="profile-navigation" aria-label="Điều hướng mua sắm">
+          <a class="btn btn-outline-primary profile-admin-link" id="profile-admin-link" href="/admin/" hidden>Quản trị cửa hàng</a>
+          <a class="btn btn-outline-primary profile-orders-link" href="/orders.html">Lịch sử mua hàng</a>
+          <a class="btn btn-outline-primary" href="/#catalog">Tiếp tục mua sắm</a>
+          <a class="btn btn-outline-primary" href="/cart.html">Xem giỏ hàng</a>
+        </nav>
+      </section>
+    </main>
+  </body>
+</html>

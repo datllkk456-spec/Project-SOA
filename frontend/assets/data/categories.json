@@ -1,0 +1,11 @@
+[
+  { "id": 1, "name": "Điện thoại", "slug": "dien-thoai", "is_active": true },
+  { "id": 2, "name": "Laptop", "slug": "laptop", "is_active": true },
+  { "id": 3, "name": "Tablet", "slug": "tablet", "is_active": true },
+  { "id": 4, "name": "Apple", "slug": "apple", "is_active": true },
+  { "id": 5, "name": "Âm thanh", "slug": "am-thanh", "is_active": true },
+  { "id": 6, "name": "Đồng hồ", "slug": "dong-ho", "is_active": true },
+  { "id": 7, "name": "Phụ kiện", "slug": "phu-kien", "is_active": true },
+  { "id": 8, "name": "Gaming", "slug": "gaming", "is_active": true },
+  { "id": 9, "name": "Nhà thông minh", "slug": "nha-thong-minh", "is_active": true }
+]
